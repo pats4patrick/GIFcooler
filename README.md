@@ -6,7 +6,10 @@
 
 **Made for the [darkFlash DV360S](https://www.amazon.com/dp/B0DSKNN8TG)** (3.2" 320x320 screen), tested on the white one. **Not** the DV360S MAX.
 
-- **[Click here to download GIFcooler_Setup.exe](../../releases/latest/download/GIFcooler_Setup.exe)** (ignore the green "Code" button)
+## ⬇️ [DOWNLOAD HERE: GIFcooler_Setup.exe](../../releases/latest/download/GIFcooler_Setup.exe)
+
+**That is the only file you need.** Ignore the green "Code" button.
+
 - Double-click it. Nothing to unzip
 - "Windows protected your PC"? Click **More info** > **Run anyway**
 - A setup window opens: pick who it is for, click **Install** (admin is recommended, not required)
@@ -26,9 +29,9 @@ Download blocked? Get [GIFcooler.zip](../../releases/latest/download/GIFcooler.z
 
 ## Watch the install
 
-From double-click to a GIF on the screen, sped up:
+From double-click to a GIF on the screen. Press play:
 
-![Installing GIFcooler and adding GIFs](gifcooler_helper_scripts/install_demo.gif)
+https://github.com/user-attachments/assets/ba34c8ad-cef7-4b3c-94f2-f9672a5cbeda
 
 ## Before you start
 
