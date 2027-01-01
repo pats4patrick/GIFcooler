@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>GIFcooler</title>
+<link rel="icon" href="__BASE__/icon.ico">
+<link rel="stylesheet" href="__BASE__/web/style.css">
+</head>
+<body>
+<div id="statusbar" class="info" role="status"><span id="dot"></span><b id="statustitle">Checking the screen...</b><span id="statusadvice"></span><label id="screenpick">Screen <select id="screenlist"></select></label><button id="theme" type="button"></button><a href="#" id="unhide" hidden></a></div>
+<div id="notices"><div id="errors" role="alert"></div><div id="warnings"></div></div>
+<div id="main">
+<div id="layout">
+<div id="left"><div id="content"></div>
+<div id="library" hidden><div class="libhead"><h2>Your GIFs <span id="count"></span></h2><button id="add" class="add">+ Add GIF</button><span class="small">or drag one anywhere onto this window</span></div>
+<div id="list"></div></div></div>
+<div id="rail"><div id="controls"></div>
+<div id="settings"><h2>Settings</h2>
+<div class="setting"><div class="label">Change GIF every</div>
+<select id="cycle">
+<option value="1">1 minute</option><option value="5">5 minutes</option><option value="10">10 minutes</option><option value="15">15 minutes (recommended)</option><option value="30">30 minutes</option><option value="60">1 hour</option><option value="180">3 hours</option><option value="0">Never (stay on one)</option></select><div id="cyclenote"></div><div id="memnote">Actual screen wear limit is unknown, so change GIFs with caution. The creator of this app uses a 15-minute cycle.</div></div>
+<div class="setting"><label class="check"><input type="checkbox" id="screenoff"> Turn screen off when PC is off</label><div class="small">Screen goes dark about a minute after the PC shuts down.</div></div>
+<div class="setting"><div class="label">Screen-ready GIFs and pictures</div><button id="opengallery">Open gif_gallery</button></div>
+<div class="setting"><div class="label">Your originals are saved in</div><a href="#" id="folder" title="Open this folder"></a><button id="changefolder">Change folder</button><div class="small">Sharing with other accounts? Pick a folder outside C:\Users so they can re-crop your GIFs.</div></div>
+<div class="setting"><button id="uninstall">Uninstall GIFcooler</button></div>
+</div></div></div></div>
+<input type="file" id="file" accept="image/*,video/*,.heic,.heif,.mov,.mkv" multiple style="display:none">
+<div id="drop">Drop your GIF here</div>
+<div id="savebar"><span id="savemsg"></span><button id="saveall">Save</button></div>
+<script src="__BASE__/web/app.js"></script>
+</body>
+</html>

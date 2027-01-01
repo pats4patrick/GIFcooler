@@ -1,0 +1,69 @@
+GIFcooler - QUICK START
+
+- Right-click GIFcooler.zip > Extract All > Extract
+- Open the GIFcooler folder
+- Double-click install_click_here_setup.bat
+- "Windows protected your PC"? Click More info > Run anyway
+- A setup window opens: pick who it is for, click Install
+- Open GIFcooler and drag in a GIF or picture
+- Press "Save and show on screen"
+
+=========================
+
+MORE DETAILS
+
+BEFORE YOU START
+- Windows 10 or 11, and internet
+- An administrator account is recommended, not required
+- Nothing else to install: setup downloads its own private
+  copy of Python (free) into GIFcooler's folder
+- Save the download in Downloads (Windows will not let you save to C:\)
+- You only ever open install_click_here_setup.bat. Leave the folders where they are
+
+WITHOUT ADMIN RIGHTS
+- Choose Just me in the setup window
+- Installs for your account only; screen starts after you sign in
+- Only one signed-in account drives the screen at a time
+
+EVERYONE ON THIS PC (with admin rights)
+- Install once. Every user gets it
+- It installs to C:\Program Files\GIFcooler (not in a user's folder),
+  so the screen works for all users. Nothing to choose
+- If you change the GIF folder, pick one outside C:\Users so everyone
+  can edit the GIFs
+- The screen starts playing when the PC starts
+- Everyone shares the same GIFs and settings
+
+USING IT
+- Crop fills the screen. Fit shows the whole picture
+- Trim any video or GIF to make your own clip (up to 30 seconds)
+- Files are kept under 5 MB. Pick lower quality or a shorter clip
+- Light mode / Dark mode button is at the top right
+- Your screen-ready files are in gif_gallery (Settings > Open gif_gallery)
+- Add files through the app, so they get cleaned to fit the screen
+- Top of the window: shows if the screen is connected
+- Icon near the clock: green = running, amber = needs attention,
+  grey = not running (look under the ^ arrow)
+- Change timer: 15 minutes is recommended. The screen's wear limit
+  is unknown, so change GIFs with caution
+- iPhone Live Photo: tap ... > Save as Video, then drag that video in
+
+IF SOMETHING GOES WRONG
+- "No admin rights": choose Just me in the setup window
+- "Could not run": right-click the zip > Properties > tick Unblock,
+  then extract again
+- Screen not found: check the cooler's USB cable, then run
+  install_click_here_setup.bat again
+- Screen not changing: close "DF space station" (also near the clock),
+  turn it off in Task Manager > Startup apps, then restart the PC
+
+UNINSTALL
+- In the app: Settings > Uninstall GIFcooler
+- Or Windows Settings > Apps > GIFcooler > Uninstall
+- It asks before deleting your GIFs (Enter keeps them)
+
+SCREEN IT WAS MADE FOR
+- 320 x 320, USB ID VID_1D6B&PID_0102, "DF space station" screens
+- Made by consumer who was frustrated with the original software,
+  no data is collected from this install. All created via Claude.
+  Feel free to modify
