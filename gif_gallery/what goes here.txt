@@ -1,0 +1,5 @@
+Your screen-ready GIFs and pictures go in gif_gallery.
+
+- Add them by dragging them into the GIFcooler app. It cleans them to fit the screen
+- After installing, your gallery is in the installed GIFcooler folder.
+  Open it from the app: Settings > Open gif_gallery
